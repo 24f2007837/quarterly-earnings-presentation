@@ -50,6 +50,18 @@
             margin-top: 30px;
         }
         
+        .email-footer {
+            position: fixed;
+            bottom: 10px;
+            right: 20px;
+            font-size: 0.6em;
+            color: #666;
+            background: rgba(0,0,0,0.3);
+            padding: 5px 10px;
+            border-radius: 5px;
+            z-index: 1000;
+        }
+        
         .code-container {
             margin: 20px 0;
         }
@@ -73,9 +85,12 @@
                 <p>
                     <small>
                         Presented by Technical Consulting Team<br>
-                        <strong>Contact:</strong> 24f2007837@ds.study.iitm.ac.in
+                        <strong>Contact:</strong> <span style="color: #4CAF50; font-size: 1.2em;">24f2007837@ds.study.iitm.ac.in</span>
                     </small>
                 </p>
+                <div style="position: fixed; bottom: 10px; right: 20px; font-size: 0.7em; color: #888;">
+                    📧 24f2007837@ds.study.iitm.ac.in
+                </div>
                 
                 <aside class="notes">
                     Welcome everyone to our Q4 2024 earnings presentation. Today we'll cover our financial performance, key metrics, and strategic outlook. This presentation uses modern web technologies to provide an interactive experience.
@@ -127,6 +142,8 @@
                         ---
                         
                         > "This quarter demonstrates our ability to deliver consistent growth while maintaining operational excellence."
+                        
+                        **Technical Contact:** 24f2007837@ds.study.iitm.ac.in
                     </textarea>
                     
                     <aside class="notes">
@@ -366,7 +383,7 @@ class FraudDetector {
                 
                 <div class="contact-info">
                     <p><strong>Technical Consultant Contact:</strong></p>
-                    <p>📧 24f2007837@ds.study.iitm.ac.in</p>
+                    <p style="font-size: 1.1em; color: #4CAF50;">📧 24f2007837@ds.study.iitm.ac.in</p>
                     <p>🔗 Connect with our team for technical inquiries</p>
                 </div>
                 
@@ -387,6 +404,11 @@ class FraudDetector {
             </section>
             
         </div>
+    </div>
+
+    <!-- Fixed email footer that appears on all slides -->
+    <div class="email-footer">
+        📧 24f2007837@ds.study.iitm.ac.in
     </div>
 
     <!-- RevealJS Scripts -->
